@@ -36,25 +36,41 @@
 
 <a href="https://github.com/rhrits/github-contribution-wrap"><img width="840" src="./art/almanac.svg" alt="Hritik Raj in ASCII · 2026 Commit Almanac snapshot · 6,826 contributions · June led with 925"/></a>
 
-### Selected projects
+I’m Hritik Raj, a full-stack developer and AI engineer at [GoDiverse](https://godiverse.com/). I work on conversational AI, collaborative tools and procurement software.
 
-I’m Hritik, a full-stack developer and AI engineer at [GoDiverse](https://godiverse.com/). I build tools for procurement, writing and learning.
+## I · HRIK AI
 
-<p><a href="https://githubwrap.coderscookies.com/"><img align="left" src="./art/githubwrap.svg" width="44" height="44" alt=""/><b>GitHubWrap</b></a><br>Turn GitHub activity into a weather almanac.</p>
+<a href="https://hriklab.com/"><img src="./art/hrik.svg" width="44" height="44" align="left" alt=""/></a>
+**[HRIK One](https://hriklab.com/)** · *Experimental language model*<br>
+I built HRIK One to follow the way people switch between Hindi, Hinglish and regional dialects, including slang and jokes.
 
-<p><a href="https://supplierverse.ai/"><img align="left" src="./art/supplierverse.svg" width="44" height="44" alt=""/><b>SupplierVerse.ai</b></a><br>Find tenders and draft bids with supporting evidence.</p>
+## II · [Foxea](https://www.foxea.xyz/)
 
-<p><a href="https://docforge.foxea.xyz/"><img align="left" src="./art/docforge.svg" width="44" height="44" alt=""/><b>DocForge</b></a><br>Write, translate and review documents with AI.</p>
+<p><a href="https://ink.foxea.xyz/"><img align="left" src="./art/ink.svg" width="36" height="36" alt=""/><b>Foxea Ink</b></a><br>Sketch together, map a system or run a retrospective on a shared whiteboard.</p>
 
-<p><a href="https://uply.foxea.xyz/"><img align="left" src="./art/uplyfox.svg" width="44" height="44" alt=""/><b>UplyFox</b></a><br>Review application answers and track jobs in Chrome.</p>
+<p><a href="https://lobby.foxea.xyz/"><img align="left" src="./art/lobby.svg" width="36" height="36" alt=""/><b>Foxea Lobby</b></a><br>Meet on video, draw together and save notes and next steps in DocForge.</p>
 
-<p><a href="https://workspace.foxea.xyz/"><img align="left" src="./art/aiopenstudio.svg" width="44" height="44" alt=""/><b>AI Open Studio</b></a><br>Research, write and sketch together in real time.</p>
+<p><a href="https://www.foxea.xyz/scribefox"><img align="left" src="./art/scribe.svg" width="36" height="36" alt=""/><b>ScribeFox</b></a><br>Transcribe Google Meet calls on your device and turn them into meeting notes.</p>
 
-<p><a href="https://affsai.com/"><img align="left" src="./art/affairsai.svg" width="44" height="44" alt=""/><b>AffairsAI</b></a><br>Catch up on the news with bilingual briefs and quizzes.</p>
+<p><a href="https://docforge.foxea.xyz/"><img align="left" src="./art/docforge.svg" width="36" height="36" alt=""/><b>DocForge</b></a><br>Write, translate and review documents with AI.</p>
 
-<p><a href="https://www.coderscookies.com/"><img align="left" src="./art/coderscookies.svg" width="44" height="44" alt=""/><b>Coders Cookies</b></a><br>Practice algorithms and prepare for coding interviews.</p>
+<p><a href="https://uply.foxea.xyz/"><img align="left" src="./art/uplyfox.svg" width="36" height="36" alt=""/><b>UplyFox</b></a><br>Review application answers and track jobs in Chrome.</p>
 
-<p><a href="https://www.micastudio.xyz/"><img align="left" src="./art/micastudio.svg" width="44" height="44" alt=""/><b>Mica Studio</b></a><br>Design wallpapers and preview them on different devices.</p>
+<p><a href="https://workspace.foxea.xyz/"><img align="left" src="./art/aiopenstudio.svg" width="36" height="36" alt=""/><b>AI Open Studio</b></a><br>Research, write and sketch together in real time.</p>
+
+## III · Other projects
+
+<p><a href="https://githubwrap.coderscookies.com/"><img align="left" src="./art/githubwrap.svg" width="36" height="36" alt=""/><b>GitHubWrap</b></a><br>Turn GitHub activity into a weather almanac.</p>
+
+<p><a href="https://supplierverse.ai/"><img align="left" src="./art/supplierverse.svg" width="36" height="36" alt=""/><b>SupplierVerse.ai</b></a><br>Find tenders and draft bids with supporting evidence.</p>
+
+<p><a href="https://affsai.com/"><img align="left" src="./art/affairsai.svg" width="36" height="36" alt=""/><b>AffairsAI</b></a><br>Catch up on the news with bilingual briefs and quizzes.</p>
+
+<p><a href="https://www.coderscookies.com/"><img align="left" src="./art/coderscookies.svg" width="36" height="36" alt=""/><b>Coders Cookies</b></a><br>Practice algorithms and prepare for coding interviews.</p>
+
+<p><a href="https://www.micastudio.xyz/"><img align="left" src="./art/micastudio.svg" width="36" height="36" alt=""/><b>Mica Studio</b></a><br>Design wallpapers and preview them on different devices.</p>
+
+[LeakGuard](https://leakguard.foxea.xyz/) · [FicomAI](https://ficomai.com/) · [NXESTLEVEL](https://nxestlevel.com/) · [0Gravity](https://www.0gravity.space/)
 
 **[Explore the full portfolio →](https://hritikswho.xyz/)**
 

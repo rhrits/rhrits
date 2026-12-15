@@ -2,13 +2,21 @@
 <style>
 svg{background:#17131f;fill:#f6ecda;font: bold 16px monospace}
 .accent{fill:#ff7848}
-@keyframes grow{0%,12%{transform:scaleY(.12)}70%,100%{transform:scaleY(1)}}
+@keyframes highlight{0%,100%{opacity:1}50%{opacity:.52}}
 @keyframes scan{0%,65%{transform:translateY(-160px)}95%,100%{transform:translateY(160px)}}
 @keyframes wave{50%{transform:rotate(-34deg)}}
 @media(prefers-reduced-motion:no-preference){
-.bar{transform-origin:0 192px;animation:grow 1.5s ease-out backwards}
+.bar{animation:highlight .85s ease-in-out}
 .scan{animation:scan 7s linear infinite}
 .arm{transform-origin:774px 94px;animation:wave 1.8s ease-in-out infinite}}
+@media(prefers-color-scheme:light){
+svg{background:#f5ecda;fill:#231e31}
+.accent{fill:#b43a11}
+circle[r="87"]{fill:#fffaf0}
+path[stroke="#f6ecda"]{stroke:#231e31}
+rect[stroke="#cbbba7"]{stroke:#231e31}
+.bar[fill="#34bb60"]{fill:#227345}
+.bar[fill="#ff7848"]{fill:#d04a18}}
 </style>
 <defs><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#ff7848" stop-opacity="0"/><stop offset="1" stop-color="#ff7848" stop-opacity=".55"/></linearGradient><clipPath id="portrait"><circle cx="115" cy="124" r="87"/></clipPath></defs>
 <rect x="9" y="9" width="822" height="230" fill="none" stroke="#cbbba7"/>
