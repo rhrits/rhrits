@@ -74,4 +74,10 @@ I built HRIK One to follow the way people switch between Hindi, Hinglish and reg
 
 **[Explore the full portfolio →](https://hritikswho.xyz/)**
 
+## IV · Daily contributions
+
+[![Daily GitHub contribution counts by weekday and week](./art/daily.svg)](./art/daily.svg)
+
+<sub>Each column is one week. Blank squares mean zero contributions. Click the calendar to zoom in.</sub>
+
 <sub>Open source · <a href="https://github.com/rhrits/github-contribution-wrap">GitHubWrap source</a> · <a href="https://github.com/rhrits/rhrits/tree/main/art">Profile artwork</a> · <a href="https://github.com/DenverCoder1/readme-typing-svg">Typing SVG</a></sub>
