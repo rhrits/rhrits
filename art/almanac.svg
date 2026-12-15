@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248">
+<style>
+svg{background:#17131f;fill:#f6ecda;font: bold 16px monospace}
+.accent{fill:#ff7848}
+@keyframes grow{0%,12%{transform:scaleY(.12)}70%,100%{transform:scaleY(1)}}
+@keyframes scan{0%,65%{transform:translateY(-160px)}95%,100%{transform:translateY(160px)}}
+@keyframes wave{50%{transform:rotate(-34deg)}}
+@media(prefers-reduced-motion:no-preference){
+.bar{transform-origin:0 192px;animation:grow 1.5s ease-out backwards}
+.scan{animation:scan 7s linear infinite}
+.arm{transform-origin:774px 94px;animation:wave 1.8s ease-in-out infinite}}
+</style>
+<defs><linearGradient id="shine" x2="0" y2="1"><stop stop-color="#ff7848" stop-opacity="0"/><stop offset="1" stop-color="#ff7848" stop-opacity=".55"/></linearGradient><clipPath id="portrait"><circle cx="115" cy="124" r="87"/></clipPath></defs>
+<rect x="9" y="9" width="822" height="230" fill="none" stroke="#cbbba7"/>
+<rect x="14" y="14" width="812" height="220" fill="none" stroke="#756853"/>
+<path class="accent" d="M9 2l7 7-7 7-7-7zM831 2l7 7-7 7-7-7zM9 232l7 7-7 7-7-7zM831 232l7 7-7 7-7-7z"/>
+<circle cx="115" cy="124" r="89" fill="none" stroke="#ff7848" stroke-width="2"/>
+<g clip-path="url(#portrait)"><circle cx="115" cy="124" r="87"/>
+<g fill="#1b1521" font-size="9" xml:space="preserve"><text x="46" y="47.0">           .:oO@@@@oo:..</text>
+<text x="46" y="54.7">       .o@@@@@@@@@@@@@@@@Oo.</text>
+<text x="46" y="62.4">     :@@@8@@@8@8@@@8@@@8@@@8o</text>
+<text x="46" y="70.1">    o@@8@@@@@88@@@@@8@@@88@@@:</text>
+<text x="46" y="77.8">   :@@@8@@@@8@@@8@8o@@@@@@8@@@o</text>
+<text x="46" y="85.5">   @@@@@@@88o+:.:::..+8@88@@@8&#x27;</text>
+<text x="46" y="93.2">   :@@@@8+::..        .:.+8@@+</text>
+<text x="46" y="100.9">    @@@@+:...          ...+@@</text>
+<text x="46" y="108.6">    8@@8::+o8888o:..:o8888+8@</text>
+<text x="46" y="116.3">    +@@+::&#x27;--oo-&#x27;:..:&#x27;-oo-&#x27;o+</text>
+<text x="46" y="124.0">    o&#x27;8+::...  .:: .:    ..+:</text>
+<text x="46" y="131.7">    +:o+::..   .::  :.   ..+&#x27;</text>
+<text x="46" y="139.4">     &#x27;+o::...  :+o..o+  ..:o</text>
+<text x="46" y="147.10000000000002">       8+::..:o888oo88o:..:+</text>
+<text x="46" y="154.8">       oo+::+8+-------+8+:+&#x27;</text>
+<text x="46" y="162.5">       :8o+::..:++++:...:o+</text>
+<text x="46" y="170.2">       :+88o:...    ...o88&#x27;</text>
+<text x="46" y="177.9">      .::+8888oo++++o888+&#x27;</text>
+<text x="46" y="185.6">    :#/::..:+88@@@@88+:.</text>
+<text x="46" y="193.3"> .:/#/#:....    ...  .:#/:.</text>
+<text x="46" y="201.0">#/##/#/#:...        .#/##/##:</text>
+</g><rect class="scan" x="26" y="97" width="178" height="29" fill="url(#shine)"/></g>
+<text x="230" y="48" letter-spacing="1">THE COMMIT ALMANAC</text><text x="797" y="48" text-anchor="end" class="accent">2026 / SNAPSHOT</text>
+<path stroke="#f6ecda" d="M230 59H797M230 63H797"/>
+<text x="229" y="126" style="font:bold 60px Georgia,serif">Hritik Raj</text>
+<g stroke="#31b858" stroke-width="7" stroke-linecap="round"><path d="M741 96l-13 9m22 6v12m16-12v12"/><path class="arm" d="M774 94l16-11"/></g>
+<rect x="737" y="75" width="42" height="38" rx="9" fill="#31b858"/><path d="M744 92q4-6 8 0m11 0q4-6 8 0m-19 6q6 10 12 0Z" fill="none" stroke="#17131f" stroke-width="2.5"/>
+<text x="230" y="165" class="accent" font-size="20">6,826 contributions</text>
+<text x="230" y="192">236-day heatwave</text><text x="230" y="216">Peak day · Sep 21</text><rect class="bar" style="animation-delay:0.0s" x="480" y="157" width="20" height="35" rx="3" fill="#34bb60"/><text x="485" y="215">J</text>
+<rect class="bar" style="animation-delay:0.09s" x="507" y="166" width="20" height="26" rx="3" fill="#34bb60"/><text x="512" y="215">F</text>
+<rect class="bar" style="animation-delay:0.18s" x="534" y="156" width="20" height="36" rx="3" fill="#34bb60"/><text x="539" y="215">M</text>
+<rect class="bar" style="animation-delay:0.27s" x="561" y="156" width="20" height="36" rx="3" fill="#34bb60"/><text x="566" y="215">A</text>
+<rect class="bar" style="animation-delay:0.36s" x="588" y="140" width="20" height="52" rx="3" fill="#34bb60"/><text x="593" y="215">M</text>
+<rect class="bar" style="animation-delay:0.44999999999999996s" x="615" y="115" width="20" height="77" rx="3" fill="#ff7848"/><text x="620" y="215">J</text>
+<rect class="bar" style="animation-delay:0.54s" x="642" y="124" width="20" height="68" rx="3" fill="#34bb60"/><text x="647" y="215">J</text>
+<rect class="bar" style="animation-delay:0.63s" x="669" y="131" width="20" height="61" rx="3" fill="#34bb60"/><text x="674" y="215">A</text>
+<rect class="bar" style="animation-delay:0.72s" x="696" y="118" width="20" height="74" rx="3" fill="#34bb60"/><text x="701" y="215">S</text>
+<rect class="bar" style="animation-delay:0.8099999999999999s" x="723" y="166" width="20" height="26" rx="3" fill="#34bb60"/><text x="728" y="215">O</text>
+<rect class="bar" style="animation-delay:0.8999999999999999s" x="750" y="149" width="20" height="43" rx="3" fill="#34bb60"/><text x="755" y="215">N</text>
+<rect class="bar" style="animation-delay:0.99s" x="777" y="158" width="20" height="34" rx="3" fill="#34bb60"/><text x="782" y="215">D</text>
+</svg>

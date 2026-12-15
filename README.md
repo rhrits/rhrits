@@ -34,22 +34,28 @@
 
 </div>
 
-<p align="center"><img src="./horizon.svg" width="800" alt=""></p>
+<a href="https://github.com/rhrits/github-contribution-wrap"><img width="840" src="./art/almanac.svg" alt="Hritik Raj in ASCII · 2026 Commit Almanac snapshot · 6,826 contributions · June led with 925"/></a>
 
 ### Selected projects
 
-I’m Hritik, a full-stack developer and AI engineer at GoDiverse. I build tools that help people research bids, edit documents and apply for jobs.
+I’m Hritik, a full-stack developer and AI engineer at [GoDiverse](https://godiverse.com/). I build tools for procurement, writing and learning.
 
-[**SupplierVerse.ai**](https://supplierverse.ai/) · Procurement<br>
-Find relevant tenders and draft bids that reviewers can trace back to supporting evidence.
+<p><a href="https://githubwrap.coderscookies.com/"><img align="left" src="./art/githubwrap.svg" width="44" height="44" alt=""/><b>GitHubWrap</b></a><br>Turn GitHub activity into a weather almanac.</p>
 
-[**DocForge**](https://docforge.foxea.xyz/) · Documents<br>
-Write, review and translate documents with AI agents, or edit them from an MCP client.
+<p><a href="https://supplierverse.ai/"><img align="left" src="./art/supplierverse.svg" width="44" height="44" alt=""/><b>SupplierVerse.ai</b></a><br>Find tenders and draft bids with supporting evidence.</p>
 
-[**UplyFox**](https://uply.foxea.xyz/) · Job applications<br>
-Fill out applications in Chrome, review suggested answers before submitting and track each application.
+<p><a href="https://docforge.foxea.xyz/"><img align="left" src="./art/docforge.svg" width="44" height="44" alt=""/><b>DocForge</b></a><br>Write, translate and review documents with AI.</p>
 
-[**GitHubWrap**](https://github.com/rhrits/github-contribution-wrap) · Open source<br>
-Explore your GitHub contribution history through interactive visualizations.
+<p><a href="https://uply.foxea.xyz/"><img align="left" src="./art/uplyfox.svg" width="44" height="44" alt=""/><b>UplyFox</b></a><br>Review application answers and track jobs in Chrome.</p>
 
-**[See all my projects on hritikswho.xyz →](https://hritikswho.xyz/)**
+<p><a href="https://workspace.foxea.xyz/"><img align="left" src="./art/aiopenstudio.svg" width="44" height="44" alt=""/><b>AI Open Studio</b></a><br>Research, write and sketch together in real time.</p>
+
+<p><a href="https://affsai.com/"><img align="left" src="./art/affairsai.svg" width="44" height="44" alt=""/><b>AffairsAI</b></a><br>Catch up on the news with bilingual briefs and quizzes.</p>
+
+<p><a href="https://www.coderscookies.com/"><img align="left" src="./art/coderscookies.svg" width="44" height="44" alt=""/><b>Coders Cookies</b></a><br>Practice algorithms and prepare for coding interviews.</p>
+
+<p><a href="https://www.micastudio.xyz/"><img align="left" src="./art/micastudio.svg" width="44" height="44" alt=""/><b>Mica Studio</b></a><br>Design wallpapers and preview them on different devices.</p>
+
+**[Explore the full portfolio →](https://hritikswho.xyz/)**
+
+<sub>Open source · <a href="https://github.com/rhrits/github-contribution-wrap">GitHubWrap source</a> · <a href="https://github.com/rhrits/rhrits/tree/main/art">Profile artwork</a> · <a href="https://github.com/DenverCoder1/readme-typing-svg">Typing SVG</a></sub>
