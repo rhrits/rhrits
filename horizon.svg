@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 106" role="img" aria-label="A sailboat at sunset">
+<style>
+@keyframes bob{50%{transform:translateY(-3px)}}
+@keyframes tide{to{stroke-dashoffset:-96}}
+@keyframes glide{to{transform:translateX(42px)}}
+@media(prefers-reduced-motion:no-preference){
+.boat{animation:bob 4s ease-in-out infinite}
+.waves{animation:tide 14s linear infinite}
+.birds{animation:glide 12s ease-in-out infinite alternate}}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffcf79"/><stop offset="1" stop-color="#fa7267"/></linearGradient>
+<linearGradient id="sea"><stop stop-color="#459cff" stop-opacity="0"/><stop offset=".32" stop-color="#459cff"/><stop offset=".7" stop-color="#42cccc"/><stop offset="1" stop-color="#42cccc" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M370 60a32 32 0 1 1 60 0Z"/>
+<g stroke="url(#sea)" fill="none" stroke-width="2" stroke-linecap="round">
+<path d="M0 60H800"/>
+<g class="waves" stroke-dasharray="28 12 4 8 12 32">
+<path d="M50 68H750M100 84H700" opacity=".8"/>
+<path d="M15 76H785M180 95H620" opacity=".45"/>
+</g></g>
+<path stroke="#ff9d69" stroke-width="3" stroke-linecap="round" d="M377 65h46m-33 7h26m-33 7h22m-8 8h12m-11 9h4"/>
+<g class="boat"><path fill="#3587d6" d="M270 56h52l-9 8h-34Z"/><path fill="#65caff" d="M296 13v39h-24Z"/><path fill="#ffab77" d="M300 25v27h17Z"/></g>
+<path class="birds" fill="none" stroke="#658bb5" stroke-linecap="round" stroke-width="2" d="M452 20q6 0 9 5q3-5 9-5m9 13q4 0 6 4q2-4 6-4m-57 6q4 0 6 4q2-4 6-4"/>
+</svg>
